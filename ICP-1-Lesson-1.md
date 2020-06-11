@@ -2,24 +2,24 @@
 
 
 Python 2:
-Python 2 was released in 2000
-The function print in python 2 uses only comma for example: “python”
-If two integers are divided in a python 2 program the result is obtained in integer value
-Here if a Unicode string value is to be saved then python2 requires to define it with “u”
-The syntax used in python 2 is somewhat difficult to understand as compared to python 3
-In terms of backward compatibility python 3 does not have backward compatibility with  python 2
-The older libraries created for python has shown absence of forward compatibility
-It is helpful to work with configuration management tools like puppet, ansible
+* Python 2 was released in 2000
+* The function print in python 2 uses only comma for example: “python”
+* If two integers are divided in a python 2 program the result is obtained in integer value
+* Here if a Unicode string value is to be saved then python2 requires to define it with “u”
+* The syntax used in python 2 is somewhat difficult to understand as compared to python 3
+* In terms of backward compatibility python 3 does not have backward compatibility with  python 2
+* The older libraries created for python has shown absence of forward compatibility
+* It is helpful to work with configuration management tools like puppet, ansible
 
 Python 3:
-Python 3 was released in 2008
-The function print in python 3 uses a parentheses and comma for example: (“python”)
-If two different integers are divided in python 3 the result obtained is a float value
-However in python 3 the default storing of the strings is in Unicode 
-The syntax used in python is very simple and much easier to understand
-The backward compatibility in python 3 when it comes to porting python 2 program to python 3 is never reliable but its not difficult
-The recent developers have been creating libraries which can be used only with python 3
-This version of python supports modern techniques like AI, machine learning and data science
+* Python 3 was released in 2008
+* The function print in python 3 uses a parentheses and comma for example: (“python”)
+* If two different integers are divided in python 3 the result obtained is a float value
+* However in python 3 the default storing of the strings is in Unicode 
+* The syntax used in python is very simple and much easier to understand
+* The backward compatibility in python 3 when it comes to porting python 2 program to python 3 is never reliable but its not difficult
+* The recent developers have been creating libraries which can be used only with python 3
+* This version of python supports modern techniques like AI, machine learning and data science
 
 
 
