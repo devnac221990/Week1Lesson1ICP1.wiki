@@ -64,7 +64,7 @@ noht
 Process finished with exit code 0
 
 
-**Program 2: ** Take two numbers from user and perform arithmetic operations on them.
+**Program 2:** Take two numbers from user and perform arithmetic operations on them.
 
 Problem Solution
 1. num1 variable is assigned to the int command where the user will give the input number 1
