@@ -1,4 +1,6 @@
 **Question 1:** State differences between Python 2 and Python 3 version. 
+
+
 Python 2:
 Python 2 was released in 2000
 The function print in python 2 uses only comma for example: “python”
